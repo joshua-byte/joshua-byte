@@ -1,46 +1,46 @@
 # Hi, I'm Joshua Sanctus
 
-Computer Science undergraduate at **RV University, Bengaluru**, with a strong interest in cybersecurity, computer science research, and the intersection of security and artificial intelligence.
+Computer Science undergraduate at **RV University, Bengaluru**, with a strong interest in cybersecurity research and the intersection of computer security, artificial intelligence, and computational methods.
 
-My primary interests lie in **network security, offensive security, penetration testing, and security research**. I also explore AI/ML security, statistical approaches to network detection, and the application of machine learning techniques to cybersecurity challenges.
+My primary interests lie in **network security, offensive security, penetration testing, and security research**. Alongside practical security engineering, I explore AI/ML security, statistical approaches to network detection, and the application of computational and machine learning techniques to complex cybersecurity problems.
 
 ## Areas of Focus
 
 - **Network Security:** Network reconnaissance and enumeration, service exploitation, infrastructure security, and network defence.
 - **Offensive Security:** Penetration testing, vulnerability assessment, Active Directory security, and exploitation research.
 - **Security Engineering:** Python-based security tooling, automated reconnaissance, and security assessment workflows.
-- **AI/ML Security:** LLM vulnerabilities, prompt injection, adversarial attacks, and machine learning applications in cybersecurity.
+- **AI/ML Security:** LLM vulnerabilities, prompt injection, adversarial attacks, data poisoning, and machine learning applications in cybersecurity.
 - **Cybersecurity Research:** Network modelling, anomaly detection, statistical methods, and computational approaches to security problems.
 
 ## Currently Working On
 
-- Exploring network penetration testing methodologies and vulnerability assessment.
-- Developing Python-based tools for network reconnaissance and security analysis.
-- Investigating network anomaly detection through statistical metrics and machine learning.
-- Exploring AI security, LLM vulnerabilities, and practical mitigation strategies.
-- Studying infrastructure security and Active Directory environments.
+- Exploring network penetration testing methodologies and vulnerability assessment techniques.
+- Developing Python-based tools for network reconnaissance, security assessment, and analysis.
+- Investigating network anomaly detection using statistical metrics and machine learning approaches.
+- Researching AI security, LLM vulnerabilities, and practical mitigation strategies.
+- Exploring infrastructure security, Active Directory environments, and attack methodologies.
 
 ## Selected Projects
 
 **[PivotRaid](https://github.com/joshua-byte/PivotRaid)**
 
-A network reconnaissance and security assessment tool for FTP, SMB, and SSH. Features include vulnerability enrichment, risk assessment, cross-service correlation, and structured reporting.
+A network reconnaissance and security assessment tool targeting FTP, SMB, and SSH services. Features include vulnerability enrichment, risk assessment, cross-service correlation, and structured security reporting.
 
 **[Lambda Shield](https://github.com/joshua-byte/CyberSecurity-Research/tree/main/Lambda-Shield)**
 
-A network modelling and malware propagation simulation project exploring uncertainty-driven propagation dynamics across different network topologies.
+A network modelling and malware propagation simulation project investigating uncertainty-driven propagation dynamics across different network topologies.
 
 **[NetWatch](https://github.com/joshua-byte/NetWatch)**
 
-A network traffic analysis and statistical anomaly detection project involving packet capture, flow analysis, and anomaly detection techniques.
+A network traffic analysis and statistical anomaly detection project involving packet capture, network flow analysis, and statistical approaches to identifying anomalous behaviour.
 
 **[AI Security Labs](https://github.com/joshua-byte/AI-Security-Labs)**
 
-A collection of practical security experiments investigating prompt injection, data poisoning, and RAG corpus poisoning, with an emphasis on evaluating potential mitigation techniques.
+A collection of practical security experiments investigating prompt injection, data poisoning, and RAG corpus poisoning, with an emphasis on evaluating potential mitigation strategies.
 
 **[VulnHub Boxes](https://github.com/joshua-byte/VulnHub-Boxes)**
 
-Documented penetration-testing assessments of intentionally vulnerable machines, covering reconnaissance, enumeration, exploitation, privilege escalation, and technical reporting.
+A collection of documented penetration-testing assessments of intentionally vulnerable machines, covering reconnaissance, enumeration, exploitation, privilege escalation, and technical reporting.
 
 ## Research & Publications
 
@@ -58,6 +58,6 @@ IEEE — I3CTCON 2026
 
 ## Connect
 
-- [GitHub](https://github.com/joshua-byte)
-- [ORCID](https://orcid.org/0009-0004-8608-3683)
-- [Email](mailto:jjesuraj37@gmail.com)
+- **GitHub:** [github.com/joshua-byte](https://github.com/joshua-byte)
+- **ORCID:** [0009-0004-8608-3683](https://orcid.org/0009-0004-8608-3683)
+- **Email:** [jjesuraj37@gmail.com](mailto:jjesuraj37@gmail.com)
